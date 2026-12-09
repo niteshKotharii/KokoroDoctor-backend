@@ -1,0 +1,10 @@
+fastapi
+mangum
+boto3
+requests
+bcrypt
+PyJWT
+pydantic[email]
+google-auth
+colorlog
+numpy<2.0
